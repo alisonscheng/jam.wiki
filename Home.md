@@ -7,5 +7,5 @@ Welcome to the Jam Wiki!
 * [Wireframes](https://github.com/snakerabbit/jam/wiki/wireframes)
 * [Component Hierarchy](https://github.com/snakerabbit/jam/wiki/component-hierarchy)
 * [Sample State](https://github.com/snakerabbit/jam/wiki/Sample-State)
-* Routes
+* [Routes](https://github.com/snakerabbit/jam/wiki/routes)
 * Schema
