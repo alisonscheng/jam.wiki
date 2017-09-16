@@ -8,4 +8,4 @@ Welcome to the Jam Wiki!
 * [Component Hierarchy](https://github.com/snakerabbit/jam/wiki/component-hierarchy)
 * [Sample State](https://github.com/snakerabbit/jam/wiki/Sample-State)
 * [Routes](https://github.com/snakerabbit/jam/wiki/routes)
-* Schema
+* #[Schema](https://github.com/snakerabbit/jam/wiki/Schema)
