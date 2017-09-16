@@ -1,3 +1,3 @@
 # Wireframes
 ## Session Form
-![session form wireframe](https://ibb.co/fZkmm5)
+![session_form_wireframe](https://image.ibb.co/kaGTYk/session_form_wireframe.png)
