@@ -5,7 +5,7 @@ Welcome to the Jam Wiki!
 
 * [MVP List](https://github.com/snakerabbit/jam/wiki/MVP-List)
 * [Wireframes](https://github.com/snakerabbit/jam/wiki/wireframes)
-* Component Hierarchy
+* [Component Hierarchy](https://github.com/snakerabbit/jam/wiki/component-hierarchy)
 * Sample State
 * Routes
 * Schema
