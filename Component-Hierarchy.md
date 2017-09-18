@@ -21,7 +21,7 @@
   + Route: /#/questions/new
   + State: errors.questionForm
 
-##Users
+## Users
 + UsersIndexContainer + UsersIndex
   + Route: /#/users/browse
   + Components:
@@ -33,18 +33,18 @@
   + Components:
     + UsersIndexItem
     + State: users[:id], ui
-##Profile
+## Profile
 + ProfileContainer + Profile
   + Route:/#/users/:userId
   + State: questions, users
   + Components:
     + Profile
     + Detail
-##Session
+## Session
 + SessionFormContainer + SessionForm
   + Route: /#/login and ?#/signup
   + State: errors.login
-##UsersSearch
+## UsersSearch
 + UserSearchIndexContainer + UserSearchIndex
   + Route: /#/
   + State: ui
