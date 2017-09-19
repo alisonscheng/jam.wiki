@@ -11,6 +11,9 @@
 | profile_url | string | not null |
 | instrument | string | not null |
 | looking_for | string | not null |
+| age | string | not null |
+| gender | string | not null |
+| 
 | password_digest | string | not null |
 | session_token | string | not null |
 |created_at | datetime | not null |
@@ -27,8 +30,7 @@
 | instrument | string | not null |
 | gender | string | not null |
 | age | integer | not null null |
-| location_lat | float | not null |
-| location_long | float | not null |
+| city | float | not null |
 | looking_for | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
