@@ -8,7 +8,6 @@
 | username | string | not null, indexed |
 | email | string | not null, indexed, unique |
 | img_url | string | not null |
-| profile_url | string | not null |
 | instrument | string | not null |
 | looking_for | string | not null |
 | age | string | not null |
@@ -45,7 +44,8 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | question_id | integer | not null |
-| user_id | string| not null |
+| user_id | integer | not null |
+| answer_id | integer | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
@@ -56,6 +56,7 @@
 | id | integer | not null, primary key |
 | conversation_id | integer | not null |
 | user_id | string| not null |
+| message_body | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
