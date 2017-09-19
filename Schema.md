@@ -60,3 +60,13 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
+ ## ``` conversations ```
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| first_user_id | integer | not null |
+| second_user_id | string| not null |
+| messages | string | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
