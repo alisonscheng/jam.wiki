@@ -1,7 +1,7 @@
 Welcome to the Jam Wiki!
 
 # Jam Proposal
-[Jam Heroku](https://github.com/snakerabbit/jam/wiki/_new)(Not An Active Link Yet)
+[Jam Heroku](https://jam-webapp.herokuapp.com/)
 
 * [MVP List](https://github.com/snakerabbit/jam/wiki/MVP-List)
 * [Wireframes](https://github.com/snakerabbit/jam/wiki/wireframes)
